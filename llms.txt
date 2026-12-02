@@ -14,8 +14,8 @@
    - MSC2020: 83C57, 34L15, 05C35, 14C30, 05C50, 05E45, 52C17, 52A37, 68V20
    - Scope: 8 arXiv-ready 2027 preprints and 9 Lean 4.33.1 formalization modules (107 theorems; 0 sorry, 0 native_decide, standard axioms only).
 
-2. `BeaconLight-Research/solved-conjectures`
-   - URL: https://github.com/BeaconLight-Research/solved-conjectures
+2. `idirectships/solved-conjectures` (companion archival monorepo)
+   - URL: https://github.com/idirectships/solved-conjectures
    - MSC2020: 05C50, 05E45, 05C05, 83C57, 68V20
    - Scope: Archival monorepo of 51 open-problem bundles (32 complete 0-sorry Lean 4.33.1 formalizations, 19 exact-arithmetic Python/C++17 suites; 18 unconditionally closed open conjectures and questions).
 
