@@ -1,0 +1,49 @@
+# BeaconLight Research — Organization Index
+
+> Public GitHub organization `BeaconLight-Research` (Drew Garman, `dru@drewgarman.dev`) hosting open-access mathematical research manuscripts, zero-float exact-arithmetic certificates, and machine-checked Lean 4.33.1 formalizations (`0 sorry`, `0 native_decide`, standard axioms `propext`, `Classical.choice`, `Quot.sound` only; 42 Zenodo-archived manuscripts).
+
+## Organization Profile
+- Organization: https://github.com/BeaconLight-Research
+- Principal Author: Drew Garman <dru@drewgarman.dev>
+- Verification Standard: Lean 4.33.1 (`0 sorry`, `0 native_decide`, standard axioms only), isolated zero-float Python (`python3 -I -S`) and C++17 exact-arithmetic verifiers, explicit scope boundaries for partial-regime or conditional results.
+
+## Public Repositories (7)
+
+1. `BeaconLight-Research/beaconlight-lean4-preprints-2027`
+   - URL: https://github.com/BeaconLight-Research/beaconlight-lean4-preprints-2027
+   - MSC2020: 83C57, 34L15, 05C35, 14C30, 05C50, 05E45, 52C17, 52A37, 68V20
+   - Scope: 8 arXiv-ready 2027 preprints and 9 Lean 4.33.1 formalization modules (107 theorems; 0 sorry, 0 native_decide, standard axioms only).
+
+2. `BeaconLight-Research/solved-conjectures`
+   - URL: https://github.com/BeaconLight-Research/solved-conjectures
+   - MSC2020: 05C50, 05E45, 05C05, 83C57, 68V20
+   - Scope: Archival monorepo of 51 open-problem bundles (32 complete 0-sorry Lean 4.33.1 formalizations, 19 exact-arithmetic Python/C++17 suites; 18 unconditionally closed open conjectures and questions).
+
+3. `BeaconLight-Research/alan-lew-conjecture-1-5`
+   - URL: https://github.com/BeaconLight-Research/alan-lew-conjecture-1-5
+   - MSC2020: 05E45, 05C50, 15A42, 68V20
+   - Scope: Partial eigenvalue sums of higher-dimensional simplicial up-Laplacians (Alan Lew Conjecture 1.5, arXiv:2508.04209); 43 Lean 4.33.1 modules and 12 exact-arithmetic certificate suites.
+
+4. `BeaconLight-Research/erdos-170-19-610-certified-proofs`
+   - URL: https://github.com/BeaconLight-Research/erdos-170-19-610-certified-proofs
+   - MSC2020: 05C35, 05C65, 05C15, 11B13, 68V20
+   - Scope: Independently audited exact-arithmetic certificates and Lean 4.33.1 formalizations for partial-regime bounds on Erdős problems #128, #170, #19 (n=13), and #610.
+
+5. `BeaconLight-Research/general-relativity-black-hole-theorems`
+   - URL: https://github.com/BeaconLight-Research/general-relativity-black-hole-theorems
+   - MSC2020: 83C57, 83C75, 83C05, 34L15, 68V20
+   - Scope: 15 Zenodo-archived mathematical general relativity manuscripts (6 pillars, 9 cross-theorem fusions) with exact rational/dyadic-interval Python verifiers and 8 Lean 4.33.1 formalizations.
+
+6. `BeaconLight-Research/quantum-mub10-ame84-and-borsuk4`
+   - URL: https://github.com/BeaconLight-Research/quantum-mub10-ame84-and-borsuk4
+   - MSC2020: 52C17, 81P40, 15A69, 51F99, 68V20
+   - Scope: 12 manuscripts on Borsuk's problem (d=4,5,6), AME(8,4), C^10 MUBs, and CAT(0) graph tensor rank, with 9 Lean 4.33.1 formalizations (0 sorry) and Python/C++17 exact verifiers.
+
+7. `BeaconLight-Research/spectral-graph-and-simplicial-theorems`
+   - URL: https://github.com/BeaconLight-Research/spectral-graph-and-simplicial-theorems
+   - MSC2020: 05C50, 05E45, 05C12, 35P15, 68V20
+   - Scope: 8 Zenodo-archived manuscripts in spectral graph theory, simplicial complexes, and Steklov eigenvalue problems, with isolated Python `-I -S` checkers, C++17 verifiers, and Lean 4.33.1 formalizations.
+
+## Independent Verification & Peer Review
+- Issue Trackers: GitHub Issues on each respective repository under `https://github.com/BeaconLight-Research/`
+- Contact: `dru@drewgarman.dev`

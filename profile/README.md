@@ -1,0 +1,21 @@
+# BeaconLight Research
+
+BeaconLight Research is an independent open-access mathematical research organization led by Drew Garman (`dru@drewgarman.dev`), publishing arXiv-ready manuscripts alongside standalone exact-arithmetic certificates and machine-checked Lean 4.33.1 formalizations. All Lean 4 proof modules are verified with `0 sorry`, `0 native_decide`, and standard axioms only (`propext`, `Classical.choice`, `Quot.sound`), and 42 manuscripts across the archive carry permanent Zenodo DOIs.
+
+## Public Repositories
+
+| Repository | MSC2020 | Core Topics | Formalization & Archive Status |
+|---|---|---|---|
+| [beaconlight-lean4-preprints-2027](https://github.com/BeaconLight-Research/beaconlight-lean4-preprints-2027) | `83C57`, `05C35`, `14C30`, `05C50`, `52C17`, `68V20` | 8 arXiv-ready 2027 preprints: QNM/SCC, Kerr $b_*$, Erdős #128, Klein eightfolds ($220$, $2046$), Alan Lew Conjecture 1.5, cospectral SRGs, Tammes spherical codes, Borsuk & distance-Laplacian polytopes | 9 Lean 4.33.1 modules (107 theorems; `0 sorry`, `0 native_decide`, standard axioms) |
+| [solved-conjectures](https://github.com/BeaconLight-Research/solved-conjectures) | `05C50`, `05E45`, `05C05`, `83C57`, `68V20` | Archival monorepo of 51 open-problem bundles (18 unconditionally closed conjectures and questions across spectral graph theory, combinatorics, and mathematical GR) | 32 Lean 4.33.1 formalizations + 19 exact-arithmetic Python/C++17 suites; Zenodo-archived |
+| [alan-lew-conjecture-1-5](https://github.com/BeaconLight-Research/alan-lew-conjecture-1-5) | `05E45`, `05C50`, `15A42`, `68V20` | Partial eigenvalue sums of higher-dimensional simplicial up-Laplacians (Alan Lew Conjecture 1.5, `arXiv:2508.04209`): $r \le 5$, $k \le 4$, codimension $\le 8$, uniform/asymptotic cutoffs, $k \ge 5200$ | 43 Lean 4.33.1 modules + 12 zero-float exact-arithmetic suites; Zenodo-archived |
+| [erdos-170-19-610-certified-proofs](https://github.com/BeaconLight-Research/erdos-170-19-610-certified-proofs) | `05C35`, `05C65`, `05C15`, `11B13`, `68V20` | Certified partial-regime bounds for Erdős problems #128 (sparse-half), #170 (sparse rulers & variational bracket), #19 (EFL at $n = 13$), and #610 (clique transversals) | Lean 4.33.1 (6 modules, 19 `leanchecker`-verified declarations for #610) + isolated Python `-I -S` certificates; Zenodo-archived |
+| [general-relativity-black-hole-theorems](https://github.com/BeaconLight-Research/general-relativity-black-hole-theorems) | `83C57`, `83C75`, `83C05`, `34L15`, `68V20` | 6 black-hole theorem pillars and 9 cross-theorem fusions: Kerr $b_*$, multi-horizon charged Penrose, RNdS/KdS/KNdS QNM & SCC, Sorce-Wald WCC, Bartnik quasi-local mass | 8 Lean 4.33.1 formalizations + 15 exact rational/dyadic-interval Python verifiers; 15 Zenodo-archived manuscripts |
+| [quantum-mub10-ame84-and-borsuk4](https://github.com/BeaconLight-Research/quantum-mub10-ame84-and-borsuk4) | `52C17`, `81P40`, `15A69`, `51F99`, `68V20` | 12 manuscripts covering Borsuk covering regimes ($d = 4, 5, 6$), $\mathrm{AME}(8,4)$ support/multiplier obstructions, $\mathbb{C}^{10}$ MUB quartet, and $\mathrm{CAT}(0)$ graph tensor rank | 9 Lean 4.33.1 formalizations (`0 sorry`) + Python `-I -S` & C++17 checkers; Zenodo-archived |
+| [spectral-graph-and-simplicial-theorems](https://github.com/BeaconLight-Research/spectral-graph-and-simplicial-theorems) | `05C50`, `05E45`, `05C12`, `35P15`, `68V20` | 8 manuscripts covering Cazenave #643, Lew §7.2 signless Brouwer disproof, Nikiforov $A_\alpha$, distance-Laplacian & distance-$A_\alpha$ rank transitions, Duval-Reiner minima, Steklov gap | 2 Lean 4.33.1 formalizations (incl. 20 theorems on distance $A_\alpha$) + 8 Python `-I -S` / C++17 checkers; 8 Zenodo-archived manuscripts |
+
+Across the organization, 42 manuscripts are permanently archived on Zenodo, and partial-regime or conditional hypotheses are stated explicitly alongside every theorem.
+
+## Independent Verification & Peer Review
+
+Every repository includes a one-command replay script, standalone zero-float verifiers, and machine-readable citation metadata (`CITATION.cff`, `llms.txt`). Independent verification reports, mathematical errata, and peer review comments are welcome via GitHub Issues on the relevant repository or by email at `dru@drewgarman.dev`.
