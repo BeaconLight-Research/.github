@@ -7,7 +7,7 @@
 - Principal Author: Drew Garman <dru@drewgarman.dev>
 - Verification Standard: Lean 4.33.1 (`0 sorry`, `0 native_decide`, standard axioms only), isolated zero-float Python (`python3 -I -S`) and C++17 exact-arithmetic verifiers, explicit scope boundaries for partial-regime or conditional results.
 
-## Public Repositories (7)
+## Public Repositories (8)
 
 1. `BeaconLight-Research/beaconlight-lean4-preprints-2027`
    - URL: https://github.com/BeaconLight-Research/beaconlight-lean4-preprints-2027
@@ -43,6 +43,10 @@
    - URL: https://github.com/BeaconLight-Research/spectral-graph-and-simplicial-theorems
    - MSC2020: 05C50, 05E45, 05C12, 35P15, 68V20
    - Scope: 8 Zenodo-archived manuscripts in spectral graph theory, simplicial complexes, and Steklov eigenvalue problems, with isolated Python `-I -S` checkers, C++17 verifiers, and Lean 4.33.1 formalizations.
+
+8. `BeaconLight-Research/beaconlight-math-mcp`
+   - URL: https://github.com/BeaconLight-Research/beaconlight-math-mcp
+   - Scope: Read-only Model Context Protocol (MCP) server (`stdio` + Cloudflare Workers Streamable HTTP) indexing the 2027 preprints, 107 Lean 4.33.1 theorems, solved conjectures, and verified disproofs (`@beaconlight-research/math-mcp`).
 
 ## Independent Verification & Peer Review
 - Issue Trackers: GitHub Issues on each respective repository under `https://github.com/BeaconLight-Research/`
